@@ -1,0 +1,28 @@
+{
+  "name": "pinions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-Native Story-to-PR Platform — From Story to PR, with context and control.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "adapters/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev": "npm run dev --workspace=apps/web",
+    "dev:api": "npm run dev --workspace=services/orchestrator",
+    "cli": "node apps/cli/dist/index.js",
+    "test": "npm run test --workspaces --if-present",
+    "clean": "rimraf **/dist **/node_modules/.cache"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "rimraf": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

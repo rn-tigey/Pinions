@@ -1,0 +1,7 @@
+{
+  "name": "@pinions/adapter-sonarqube",
+  "version": "0.1.0", "type": "module", "main": "./dist/index.js", "types": "./dist/index.d.ts",
+  "scripts": { "build": "tsc" },
+  "dependencies": { "@pinions/task-model": "*", "@pinions/adapter-sdk": "*" },
+  "devDependencies": { "typescript": "^5.4.0" }
+}

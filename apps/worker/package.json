@@ -1,0 +1,13 @@
+{
+  "name": "@pinions/worker",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": { "build": "tsc", "dev": "tsc --watch", "start": "node dist/index.js" },
+  "dependencies": {
+    "@pinions/task-model": "*",
+    "@pinions/adapter-sdk": "*",
+    "@pinions/orchestrator": "*"
+  },
+  "devDependencies": { "typescript": "^5.4.0" }
+}

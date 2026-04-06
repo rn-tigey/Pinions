@@ -1,0 +1,13 @@
+{
+  "name": "@pinions/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": { "pinions": "./dist/index.js" },
+  "scripts": { "build": "tsc", "dev": "tsc --watch" },
+  "dependencies": {
+    "@pinions/task-model": "*",
+    "@pinions/adapter-sdk": "*"
+  },
+  "devDependencies": { "typescript": "^5.4.0" }
+}
